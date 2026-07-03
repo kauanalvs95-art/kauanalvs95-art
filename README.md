@@ -5,7 +5,7 @@ Estou em transição de carreira em direção ao **desenvolvimento backend**, co
 ## 🚀 Sobre mim
 
 - 🎓 Cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas**
-- 🐍 Estudando Python através da trilha de backend da **Alura** (472h), já passando por Git/GitHub, Programação Orientada a Objetos, estruturas de dados e desenvolvimento de APIs
+- 🐍 Estudando Python através da trilha de backend da **Alura** (472h), já passando Programação Orientada a Objetos, estruturas de dados, redes e desenvolvimento de APIs
 - 🔭 Meu objetivo é atuar como **desenvolvedor backend**, com foco em construir sistemas robustos e bem estruturados
 - 🌱 Atualmente aprofundando conhecimentos em **FastAPI** e construção de APIs REST
 - 💡 Gosto de aprender programando na prática: cada conceito novo eu tento transformar em um projeto pequeno e funcional
